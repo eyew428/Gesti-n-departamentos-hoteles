@@ -9,7 +9,6 @@ export const Header = () => {
     <header className="header">
       <div className="header-left">
         <div className="logo">
-          <span>Gestion de Inmuebles</span>
         </div>
       </div>
 
@@ -22,9 +21,7 @@ export const Header = () => {
           </>
         ) : (
           <>
-            <Link className="btn btn-ghost" to={"/login"}>
-              Login
-            </Link>
+            
           </>
         )}
       </div>

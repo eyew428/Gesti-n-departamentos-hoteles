@@ -1,0 +1,325 @@
+
+/* ==========================================
+   SIDEBAR - BARRA LATERAL
+========================================== */
+
+/* Contenedor principal del Sidebar */
+.sidebar {
+    width: 250px;
+    min-width: 250px;
+    height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+
+    background-color: #ffffff;
+    border-right: 1px solid #e8edf3;
+
+    padding: 25px 16px;
+    box-sizing: border-box;
+
+    position: sticky;
+    top: 0;
+}
+
+/* ==========================================
+   LOGOTIPO
+========================================== */
+
+.sidebar-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    height: 65px;
+    margin-bottom: 35px;
+}
+
+.sidebar-logo span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 48px;
+    height: 48px;
+
+    background-color: #4f46e5;
+    color: #ffffff;
+
+    font-size: 19px;
+    font-weight: 700;
+
+    border-radius: 12px;
+    letter-spacing: 1px;
+}
+
+/* ==========================================
+   NAVEGACIÓN
+========================================== */
+
+.nav {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+
+    flex: 1;
+}
+
+/* Títulos de las secciones */
+.nav-label {
+    margin: 18px 0 10px 12px;
+
+    color: #94a3b8;
+    font-size: 11px;
+    font-weight: 700;
+
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+}
+
+/* Enlaces de navegación */
+.nav-item {
+    display: flex;
+    align-items: center;
+
+    min-height: 44px;
+    padding: 0 13px;
+
+    color: #64748b;
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    border-radius: 8px;
+
+    transition: all 0.2s ease;
+}
+
+.btn-btn-ghost {
+     display: flex;
+    align-items: center;
+
+    min-height: 44px;
+    padding: 0 13px;
+
+    color: #64748b;
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    border-radius: 8px;
+
+    transition: all 0.2s ease;
+}
+
+.nav-item-2 {
+    display: flex;
+    align-items: center;
+
+    min-height: 44px;
+    padding: 0 13px;
+
+    color: #64748b;
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    border-radius: 8px;
+
+    transition: all 0.2s ease;
+}
+
+.nav-item-3 {
+    display: flex;
+    align-items: center;
+
+    min-height: 44px;
+    padding: 0 13px;
+
+    color: #64748b;
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    border-radius: 8px;
+
+    transition: all 0.2s ease;
+}
+
+.nav-item-4 {
+    display: flex;
+    align-items: center;
+
+    min-height: 44px;
+    padding: 0 13px;
+
+    color: #64748b;
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    border-radius: 8px;
+
+    transition: all 0.2s ease;
+}
+
+.nav-item-5 {
+    display: flex;
+    align-items: center;
+
+    min-height: 44px;
+    padding: 0 13px;
+
+    color: #64748b;
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    border-radius: 8px;
+
+    transition: all 0.2s ease;
+}
+
+.nav-item-6 {
+    display: flex;
+    align-items: center;
+
+    min-height: 44px;
+    padding: 0 13px;
+
+    color: #64748b;
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    border-radius: 8px;
+
+    transition: all 0.2s ease;
+}
+
+.nav-item-7 {
+    display: flex;
+    align-items: center;
+
+    min-height: 44px;
+    padding: 0 13px;
+
+    color: #64748b;
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    border-radius: 8px;
+
+    transition: all 0.2s ease;
+}
+
+
+/* Efecto al pasar el cursor */
+.nav-item:hover {
+    background-color: #f1f5f9;
+    color: #4f46e5;
+}
+
+/* ==========================================
+   ENLACE ACTIVO
+========================================== */
+
+.nav-item.active {
+    background-color: #eef2ff;
+    color: #4f46e5;
+
+    font-weight: 600;
+
+    border-left: 3px solid #4f46e5;
+}
+
+/* ==========================================
+   PIE DEL SIDEBAR
+========================================== */
+
+.sidebar-footer {
+    margin-top: auto;
+    padding-top: 15px;
+
+    border-top: 1px solid #e8edf3;
+}
+
+/* ==========================================
+   AVATAR DEL USUARIO
+========================================== */
+
+.avatar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #e0e7ff;
+    color: #4f46e5;
+
+    font-weight: 700;
+    border-radius: 50%;
+}
+
+.avatar-sm {
+    width: 30px;
+    height: 30px;
+
+    margin-right: 10px;
+
+    font-size: 11px;
+}
+
+/* ==========================================
+   RESPONSIVE - TABLETS
+========================================== */
+
+@media (max-width: 768px) {
+
+    .sidebar {
+        width: 200px;
+        min-width: 200px;
+        padding: 20px 12px;
+    }
+
+    .nav-item {
+        font-size: 13px;
+    }
+
+}
+
+/* ==========================================
+   RESPONSIVE - CELULARES
+========================================== */
+
+@media (max-width: 480px) {
+
+    .sidebar {
+        width: 160px;
+        min-width: 160px;
+        padding: 15px 8px;
+    }
+
+    .sidebar-logo {
+        margin-bottom: 20px;
+    }
+
+    .nav-item {
+        padding: 0 8px;
+        font-size: 12px;
+    }
+
+    .nav-label {
+        font-size: 10px;
+        margin-left: 8px;
+    }
+
+}

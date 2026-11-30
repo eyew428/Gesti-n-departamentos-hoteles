@@ -1,5 +1,6 @@
 import { Link, useLocation, useParams } from "react-router";
 import { useAuth } from "../context/AuthContext";
+import "../styles/SideBar.css"
 
 export const SideBar = () => {
   const { user, logged } = useAuth();
@@ -9,7 +10,7 @@ export const SideBar = () => {
   return (
     <aside className="sidebar">
       <div className="sidebar-logo">
-        <span>TFS</span>
+        <span>GDH</span>
       </div>
 
       <nav className="nav">
@@ -22,25 +23,29 @@ export const SideBar = () => {
           Inicio
         </Link>
 
-        {logged && (
+        <Link className="btn-btn-ghost" to={"/login"}>
+              Login
+            </Link>
+
+        {/* {logged && ( */}
           <>
             <Link
-              className={`nav-item${location === "perfil" ? " active" : ""}`}
+              className={`nav-item-2${location === "perfil" ? " active" : ""}`}
               to={"/perfil"}
             >
               Perfil
             </Link>
             <Link
-              className={`nav-item${location === "miscompras" ? " active" : ""}`}
+              className={`nav-item-3${location === "miscompras" ? " active" : ""}`}
             >
               Mis compras
             </Link>
           </>
-        )}
+        {/* )} */}
 
         {user && user.rol === "Admin" && (
           <Link
-            className={`nav-item${location === "compras" ? " active" : ""}`}
+            className={`nav-item-4${location === "compras" ? " active" : ""}`}
           >
             Compras
           </Link>
@@ -50,13 +55,13 @@ export const SideBar = () => {
           <>
             <div className="nav-label">Administración</div>
             <Link
-              className={`nav-item${location === "productos" ? " active" : ""}`}
+              className={`nav-item-5${location === "productos" ? " active" : ""}`}
               to={"/productos"}
             >
               Productos
             </Link>
             <Link
-              className={`nav-item${location === "usuarios" ? " active" : ""}`}
+              className={`nav-item-6${location === "usuarios" ? " active" : ""}`}
               to={"/usuarios"}
             >
               Usuarios
@@ -67,7 +72,7 @@ export const SideBar = () => {
 
       <div className="sidebar-footer">
         {user && (
-          <Link className="nav-item" to={"/perfil"}>
+          <Link className="nav-item-7" to={"/perfil"}>
             <span className="avatar avatar-sm">{user.iniciales}</span> Mi
             cuenta{" "}
           </Link>

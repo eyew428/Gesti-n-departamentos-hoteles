@@ -4,7 +4,7 @@ function Alojamientos({ onAddAlojamientos }) {
 
  const [form, setForma] = useState({
     nombre: "",
-    tipo: "Hotel",
+    tipo: "Ninguno",
     localizacion: "",
     precio: "",
  });
@@ -32,7 +32,7 @@ function Alojamientos({ onAddAlojamientos }) {
 
     setForma({
       nombre: "",
-      tipo: "Hotel",
+      tipo: "Ninguno",
       localizacion: "",
       precio: ""
     });
@@ -60,6 +60,11 @@ function Alojamientos({ onAddAlojamientos }) {
           value={form.type}
           onChange={GestionarCambio}
         >
+
+          <option value="Ninguno">
+            Ninguno
+          </option>
+
           <option value="Hotel">
             Hotel
           </option>
@@ -74,14 +79,6 @@ function Alojamientos({ onAddAlojamientos }) {
           name="location"
           placeholder="Ubicación"
           value={form.location}
-          onChange={GestionarCambio}
-        />
-
-        <input
-          type="number"
-          name="price"
-          placeholder="Precio por noche"
-          value={form.price}
           onChange={GestionarCambio}
         />
 
