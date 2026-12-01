@@ -15,8 +15,6 @@ export const Header = () => {
       <div className="header-right">
         {user ? (
           <>
-            <button className="btn btn-ghost btn-icon">🔔</button>
-            {/* <div className="avatar">{user.username.slice(0, 2)}</div> */}
             <DropDownAvatar />
           </>
         ) : (

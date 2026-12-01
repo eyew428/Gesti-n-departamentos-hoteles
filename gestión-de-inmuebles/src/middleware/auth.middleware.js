@@ -10,7 +10,7 @@ export async function autenticar(req, res, next) {
         const cliente = await prismaDB.cliente.findUnique({
             where: { id:payload.id }
         }) 
-        req.user = cliente
+        req.cliente = cliente
         next()
     } catch (error) {
       res.status(401).json({ message: "token invalido" })

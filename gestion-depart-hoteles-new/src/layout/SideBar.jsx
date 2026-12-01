@@ -27,7 +27,11 @@ export const SideBar = () => {
               Login
             </Link>
 
-        {/* {logged && ( */}
+              <Link className="btn-btn-ghost-2" to={"/logout"}>
+              Logout
+            </Link>
+
+        {logged && (
           <>
             <Link
               className={`nav-item-2${location === "perfil" ? " active" : ""}`}
@@ -41,7 +45,7 @@ export const SideBar = () => {
               Mis compras
             </Link>
           </>
-        {/* )} */}
+         )}
 
         {user && user.rol === "Admin" && (
           <Link

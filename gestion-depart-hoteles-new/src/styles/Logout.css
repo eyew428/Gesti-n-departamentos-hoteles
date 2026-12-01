@@ -1,0 +1,142 @@
+
+/* Contenedor principal */
+.logout-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  min-height: 100vh;
+  width: 100%;
+
+  background-color: #f4f6f9;
+
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Ventana emergente */
+.logout-modal {
+  width: 90%;
+  max-width: 400px;
+
+  padding: 35px 30px;
+
+  background-color: #ffffff;
+
+  border-radius: 16px;
+
+  text-align: center;
+
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+
+  animation: aparecer 0.25s ease-in-out;
+}
+
+/* Icono de cierre */
+.logout-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 65px;
+  height: 65px;
+
+  margin: 0 auto 20px;
+
+  background-color: #fff1f0;
+
+  border-radius: 50%;
+
+  color: #dc4c4c;
+
+  font-size: 35px;
+}
+
+/* Título */
+.logout-modal h2 {
+  margin-bottom: 12px;
+
+  color: #252525;
+
+  font-size: 23px;
+  font-weight: 600;
+}
+
+/* Mensaje */
+.logout-modal p {
+  margin-bottom: 28px;
+
+  color: #777777;
+
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Contenedor de botones */
+.logout-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+/* Estilos generales de botones */
+.logout-buttons button {
+  flex: 1;
+
+  padding: 12px 15px;
+
+  border: none;
+  border-radius: 8px;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: all 0.2s ease;
+}
+
+/* Botón cancelar */
+.btn-cancelar {
+  background-color: #f0f1f3;
+  color: #444444;
+}
+
+.btn-cancelar:hover {
+  background-color: #e2e4e8;
+}
+
+/* Botón cerrar sesión */
+.btn-logout {
+  background-color: #dc4c4c;
+  color: #ffffff;
+}
+
+.btn-logout:hover {
+  background-color: #c83b3b;
+}
+
+/* Animación de entrada */
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Adaptación para dispositivos pequeños */
+@media (max-width: 480px) {
+
+  .logout-modal {
+    padding: 28px 20px;
+  }
+
+  .logout-buttons {
+    flex-direction: column;
+  }
+
+}
