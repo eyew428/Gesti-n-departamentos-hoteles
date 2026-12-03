@@ -1,11 +1,11 @@
 import "../styles/Home.css"
-import Alojamientos from "./Alojamientos";
+import BuscarAlojamientos from "./BuscarAlojamientos";
 
 function Home() {
 
     return (
     <>
-    <Alojamientos />
+    <BuscarAlojamientos />
     </>
     );
 

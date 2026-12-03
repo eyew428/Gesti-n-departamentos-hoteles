@@ -43,6 +43,8 @@ model Inmueble {
   id        String      @id @default(uuid())
   nombre    String
   precio    Decimal
+  ubicacion String 
+
 
   detalles  DetalleAlquiler[]
 

@@ -1,0 +1,25 @@
+GET http://localhost:8080/inmuebles
+###
+
+get http://localhost:8080/inmuebles/18424890-36a1-48c4-ba02-f1981b22ca28
+###
+
+post http://localhost:8080/inmuebles
+Content-Type: application/json
+
+{
+    "nombre": "Altos del Arapey",
+    "precio": 2489,
+    "ubicacion": "Salto"
+}
+###
+
+post http://localhost:8080/inmuebles/alquiler
+Content-Type: application/json
+
+{
+    "clienteId": "592f92c5-d3ef-448a-8415-c48cb2e4eef6",
+    "fecha": "2026-10-07T23:09:00.927Z",
+    "precio": 2489,
+    "inmuebleId": "18424890-36a1-48c4-ba02-f1981b22ca28"
+}

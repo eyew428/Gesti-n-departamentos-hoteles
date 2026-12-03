@@ -1,0 +1,373 @@
+
+/* ================================
+   ESTILOS GENERALES
+================================ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f8f9fa;
+  color: #252525;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.main-layout {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* ================================
+   BARRA DE NAVEGACIÓN
+================================ */
+
+.navbar {
+  width: 100%;
+  min-height: 80px;
+  padding: 0 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ffffff;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.navbar-logo h2,
+.footer h3 {
+  font-size: 25px;
+  font-weight: 700;
+  color: #263b36;
+}
+
+.navbar-logo span,
+.footer span {
+  color: #80a899;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 35px;
+  list-style: none;
+}
+
+.navbar-links a {
+  font-size: 14px;
+  color: #666666;
+  transition: color 0.3s;
+}
+
+.navbar-links a:hover {
+  color: #80a899;
+}
+
+.navbar-button {
+  background-color: #263b36;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 7px;
+  font-size: 14px;
+  transition: background 0.3s;
+}
+
+.navbar-button:hover {
+  background-color: #80a899;
+}
+
+/* ================================
+   SECCIÓN PRINCIPAL / HERO
+================================ */
+
+.hero {
+  min-height: 430px;
+  display: flex;
+  align-items: center;
+  padding: 70px 10%;
+  background: linear-gradient(
+    120deg,
+    #e9f0ed,
+    #f5f7f5
+  );
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.hero-tag,
+.section-subtitle {
+  color: #80a899;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 5vw, 58px);
+  line-height: 1.15;
+  margin: 20px 0;
+  color: #263b36;
+}
+
+.hero h1 span {
+  color: #80a899;
+}
+
+.hero p {
+  max-width: 470px;
+  color: #777777;
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.hero-button {
+  display: inline-block;
+  padding: 14px 25px;
+  background-color: #263b36;
+  color: white;
+  border-radius: 7px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.hero-button:hover {
+  background-color: #80a899;
+  transform: translateY(-2px);
+}
+
+/* ================================
+   SECCIONES DE INMUEBLES
+================================ */
+
+.property-section {
+  padding: 75px 8%;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  margin-bottom: 35px;
+  gap: 20px;
+}
+
+.section-heading h2 {
+  font-size: 32px;
+  color: #263b36;
+  margin-top: 10px;
+}
+
+.section-heading p {
+  color: #888888;
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+/* ================================
+   GRILLA DE TARJETAS
+================================ */
+
+.property-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+}
+
+/* ================================
+   TARJETAS DE INMUEBLES
+================================ */
+
+.property-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #eeeeee;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.property-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Imagen del inmueble */
+
+.property-image {
+  position: relative;
+  width: 100%;
+  height: 280px;
+  overflow: hidden;
+}
+
+.property-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s;
+}
+
+.property-card:hover .property-image img {
+  transform: scale(1.04);
+}
+
+/* Etiqueta del tipo de inmueble */
+
+.property-type {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  background-color: rgba(255, 255, 255, 0.95);
+  color: #263b36;
+  padding: 8px 14px;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Información debajo de la imagen */
+
+.property-info {
+  padding: 22px;
+}
+
+.property-info h3 {
+  color: #263b36;
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.property-price {
+  color: #80a899;
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.property-location {
+  color: #888888;
+  font-size: 14px;
+}
+
+/* ================================
+   PIE DE PÁGINA
+================================ */
+
+.footer {
+  background-color: #263b36;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.footer h3 {
+  color: white;
+  margin-bottom: 12px;
+}
+
+.footer p {
+  color: #d0d9d5;
+  margin-bottom: 18px;
+}
+
+.footer small {
+  color: #aebbb5;
+  font-size: 12px;
+}
+
+/* ================================
+   DISEÑO RESPONSIVE
+================================ */
+
+/* Tablets */
+
+@media (max-width: 768px) {
+
+  .navbar {
+    padding: 20px 5%;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .navbar-links {
+    gap: 15px;
+    order: 3;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .hero {
+    padding: 60px 7%;
+  }
+
+  .property-section {
+    padding: 55px 5%;
+  }
+
+  .section-heading {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .property-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Celulares */
+
+@media (max-width: 480px) {
+
+  .navbar-logo h2 {
+    font-size: 21px;
+  }
+
+  .navbar-button {
+    padding: 10px 15px;
+    font-size: 12px;
+  }
+
+  .navbar-links {
+    gap: 12px;
+  }
+
+  .navbar-links a {
+    font-size: 12px;
+  }
+
+  .hero {
+    min-height: 350px;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .hero p {
+    font-size: 14px;
+  }
+
+  .section-heading h2 {
+    font-size: 27px;
+  }
+
+  .property-image {
+    height: 220px;
+  }
+
+  .property-info h3 {
+    font-size: 18px;
+  }
+}

@@ -1,11 +1,10 @@
 import { useState } from "react";
 
-function Alojamientos({ onAddAlojamientos }) {
+function BuscarAlojamientos({ onAddBuscarAlojamientos }) {
 
  const [form, setForma] = useState({
     nombre: "",
     tipo: "Ninguno",
-    localizacion: "",
     precio: "",
  });
 
@@ -23,17 +22,16 @@ function Alojamientos({ onAddAlojamientos }) {
 
     event.preventDefault();
 
-    if (!form.nombre || !form.localizacion || !form.precio) {
+    if (!form.nombre || !form.precio) {
       alert("Completa todos los campos.");
       return;
     }
 
-    onAddAlojamientos(form);
+    onAddBuscarAlojamientos(form);
 
     setForma({
       nombre: "",
       tipo: "Ninguno",
-      localizacion: "",
       precio: ""
     });
   }
@@ -74,14 +72,6 @@ function Alojamientos({ onAddAlojamientos }) {
           </option>
         </select>
 
-        <input
-          type="text"
-          name="location"
-          placeholder="Ubicación"
-          value={form.location}
-          onChange={GestionarCambio}
-        />
-
         <button
           type="submit"
           className="button-primary">
@@ -95,4 +85,4 @@ function Alojamientos({ onAddAlojamientos }) {
      );
 }
  
-export default Alojamientos;
+export default BuscarAlojamientos;
